@@ -562,6 +562,259 @@ let preguntas = [
  o:["Verifica que la aplicación sea resistente a ataques y proteja datos sensibles.","Prueba la apariencia visual de la UI.","Prueba la integración de módulos.","Prueba que los requisitos funcionales estén completos."],
  c:0},
 
+// CYPRESS (Nivel intermedio)
+
+// 111
+{p:"¿Para qué sirve el comando cy.intercept() en Cypress?",
+ o:["Para interceptar y controlar peticiones HTTP.","Para simular eventos del teclado.","Para manejar cookies del navegador.","Para ejecutar pruebas en paralelo."],
+ c:0},
+
+// 112
+{p:"¿Qué ventaja principal ofrece Cypress frente a Selenium?",
+ o:["Se ejecuta en el mismo ciclo del navegador.","No necesita JavaScript.","Funciona solo en backend.","No requiere configuración."],
+ c:0},
+
+// 113
+{p:"¿Qué hace el comando cy.fixture()?",
+ o:["Carga datos estáticos desde archivos.","Ejecuta pruebas condicionales.","Intercepta APIs.","Limpia el estado del navegador."],
+ c:0},
+
+// 114
+{p:"¿Cuál es el propósito de los custom commands en Cypress?",
+ o:["Reutilizar lógica común en las pruebas.","Ejecutar pruebas más rápido.","Reducir el tamaño del proyecto.","Evitar el uso de assertions."],
+ c:0},
+
+// 115
+{p:"¿Cómo maneja Cypress las esperas (waits)?",
+ o:["Automáticamente hasta que el elemento esté disponible.","Solo con waits manuales.","Mediante timers del sistema.","No soporta esperas."],
+ c:0},
+
+// 116
+{p:"¿Qué comando se usa para manejar variables de entorno en Cypress?",
+ o:["Cypress.env()","cy.config()","process.env()","cy.variable()"],
+ c:0},
+
+// 117
+{p:"¿Qué permite hacer cy.stub()?",
+ o:["Simular funciones y controlar su comportamiento.","Interceptar peticiones HTTP.","Crear datos fake.","Ejecutar pruebas asincrónicas."],
+ c:0},
+
+// 118
+{p:"¿Qué tipo de pruebas se realizan principalmente con Cypress?",
+ o:["Pruebas end-to-end.","Pruebas unitarias puras.","Pruebas de carga.","Pruebas de estrés."],
+ c:0},
+
+// 119
+{p:"¿Qué significa que Cypress tenga time-travel debugging?",
+ o:["Permite ver cada paso ejecutado en la prueba.","Ejecuta pruebas en el pasado.","Repite pruebas automáticamente.","Guarda pruebas fallidas."],
+ c:0},
+
+// 120
+{p:"¿Qué comando se utiliza para manejar múltiples pestañas en Cypress?",
+ o:["Cypress no soporta múltiples pestañas de forma nativa.","cy.tab()","cy.window()","cy.switchTab()"],
+ c:0},
+
+
+/* POSTMAN (Nivel intermedio) */
+
+// 121
+{p:"¿Para qué se utilizan las variables de entorno en Postman?",
+ o:["Para reutilizar valores según el entorno.","Para crear pruebas visuales.","Para controlar versiones del API.","Para ejecutar colecciones en paralelo."],
+ c:0},
+
+// 122
+{p:"¿Qué permite hacer el Collection Runner en Postman?",
+ o:["Ejecutar múltiples requests de forma automatizada.","Diseñar interfaces gráficas.","Mockear servicios.","Monitorear servidores."],
+ c:0},
+
+// 123
+{p:"¿Qué lenguaje se usa para escribir tests en Postman?",
+ o:["JavaScript","Python","Java","TypeScript"],
+ c:0},
+
+// 124
+{p:"¿Qué es un Pre-request Script en Postman?",
+ o:["Código que se ejecuta antes de enviar la petición.","Código que valida la respuesta.","Un script para seguridad.","Un script para limpiar variables."],
+ c:0},
+
+// 125
+{p:"¿Qué función cumple pm.response.to.have.status(200)?",
+ o:["Verifica el código de estado de la respuesta.","Envía una petición GET.","Guarda datos en variables.","Mide el tiempo de respuesta."],
+ c:0},
+
+// 126
+{p:"¿Para qué sirve Newman?",
+ o:["Ejecutar colecciones de Postman desde la línea de comandos.","Crear mocks.","Diseñar APIs.","Depurar respuestas."],
+ c:0},
+
+// 127
+{p:"¿Qué es un Mock Server en Postman?",
+ o:["Un servidor simulado que devuelve respuestas predefinidas.","Un servidor real de producción.","Un sistema de autenticación.","Un validador de esquemas."],
+ c:0},
+
+// 128
+{p:"¿Qué permite hacer pm.environment.set()?",
+ o:["Guardar variables en el entorno actual.","Eliminar colecciones.","Cambiar el método HTTP.","Validar headers."],
+ c:0},
+
+// 129
+{p:"¿Qué se puede validar en la pestaña Tests de Postman?",
+ o:["Cuerpo de la respuesta, headers y tiempos.","Solo el status code.","Solo la seguridad.","Solo la base de datos."],
+ c:0},
+
+// 130
+{p:"¿Cuál es una ventaja clave de Postman en pruebas de APIs?",
+ o:["Facilita la automatización y validación de servicios REST.","Reemplaza el backend.","Diseña bases de datos.","Genera UI automáticamente."],
+ c:0},
+
+ // 131
+{p:"¿Para qué utiliza un QA principalmente Jira?",
+ o:["Gestionar y dar seguimiento a bugs, tareas y casos de prueba.","Escribir código backend.","Diseñar interfaces gráficas.","Ejecutar pruebas automatizadas."],
+ c:0},
+
+// 132
+{p:"¿Qué información clave debe incluir un bug reportado en Jira?",
+ o:["Pasos para reproducir, resultado esperado y resultado actual.","Solo el título.","Únicamente el nombre del tester.","Solo el entorno."],
+ c:0},
+
+// 133
+{p:"¿Qué es un Issue en Jira?",
+ o:["Cualquier tipo de trabajo como bug, tarea o historia.","Solo un error crítico.","Un archivo adjunto.","Un comentario del usuario."],
+ c:0},
+
+// 134
+{p:"¿Qué tipo de Issue usa un QA para reportar un error?",
+ o:["Bug.","Epic.","Story.","Task."],
+ c:0},
+
+// 135
+{p:"¿Para qué sirve el campo Priority en Jira?",
+ o:["Indicar la urgencia del issue.","Asignar el desarrollador.","Definir el sprint.","Cambiar el estado."],
+ c:0},
+
+// 136
+{p:"¿Qué significa que un bug esté en estado 'In Progress'?",
+ o:["Está siendo trabajado por el responsable.","Ya fue cerrado.","Está pendiente de revisión.","Aún no fue asignado."],
+ c:0},
+
+// 137
+{p:"¿Qué es un Sprint en Jira?",
+ o:["Un periodo de tiempo para completar trabajo planificado.","Un tipo de bug.","Un reporte automático.","Un entorno de pruebas."],
+ c:0},
+
+// 138
+{p:"¿Por qué es importante adjuntar evidencias (screenshots o videos) en Jira?",
+ o:["Facilitan la comprensión y reproducción del bug.","Solo por estética.","Para aumentar la prioridad.","No es importante."],
+ c:0},
+
+// 139
+{p:"¿Qué es un Workflow en Jira?",
+ o:["El flujo de estados por los que pasa un issue.","Un tipo de reporte.","Un plugin de automatización.","Un tablero."],
+ c:0},
+
+// 140
+{p:"¿Qué acción suele realizar un QA cuando un bug reaparece?",
+ o:["Reabrir el bug.","Crear un Epic.","Cerrar el ticket.","Cambiar el sprint."],
+ c:0},
+// 141
+{p:"¿Qué harías si no tienes tiempo para probar todas las funcionalidades?",
+ o:["No probar nada.","Probar solo lo que me gusta.","Priorizar funcionalidades críticas según riesgo e impacto.","Esperar a la siguiente versión."],
+ c:2},
+
+// 142
+{p:"¿Qué es el retesting?",
+ o:["Probar nuevas funcionalidades.","Volver a ejecutar pruebas sobre un bug corregido.","Ejecutar pruebas automáticas.","Probar en producción."],
+ c:1},
+
+// 143
+{p:"¿Qué harías si un desarrollador rechaza un bug diciendo que no es válido?",
+ o:["Cerrar el bug.","Discutir sin evidencia.","Mostrar pasos claros y evidencia para justificarlo.","Ignorar el problema."],
+ c:2},
+
+// 144
+{p:"¿Qué información es clave antes de empezar a probar una historia?",
+ o:["Solo el diseño.","Requerimientos, criterios de aceptación y alcance.","El nombre del desarrollador.","El sprint anterior."],
+ c:1},
+
+// 145
+{p:"¿Cómo confirmas que un bug fue solucionado correctamente?",
+ o:["Cerrándolo automáticamente.","Ejecutando nuevamente los pasos y validando el resultado esperado.","Preguntando al desarrollador.","Esperando feedback del usuario."],
+ c:1},
+
+// 146
+{p:"¿Cuál es la diferencia entre prioridad y severidad?",
+ o:["No hay diferencia.","Severidad es impacto técnico, prioridad es urgencia de corrección.","Prioridad es impacto técnico.","Severidad depende del negocio."],
+ c:1},
+
+// 147
+{p:"¿Qué harías si encuentras un bug crítico antes de una release?",
+ o:["Ignorarlo.","Reportarlo inmediatamente y comunicar el riesgo al equipo.","Esperar al siguiente sprint.","Solo documentarlo."],
+ c:1},
+
+// 148
+{p:"¿Qué tipo de prueba se enfoca en la experiencia del usuario?",
+ o:["Funcional.","Usabilidad.","Carga.","Integración."],
+ c:1},
+
+// 149
+{p:"¿Qué es una matriz de trazabilidad?",
+ o:["Una lista de bugs.","Un documento que relaciona requerimientos con casos de prueba.","Un backlog.","Un pipeline CI/CD."],
+ c:1},
+
+// 150
+{p:"¿Qué riesgo existe si no se hacen pruebas de regresión?",
+ o:["Ninguno.","Que funcionalidades existentes fallen por nuevos cambios.","Que el sistema sea más rápido.","Que haya menos bugs."],
+ c:1},
+
+// 151
+{p:"¿Qué harías si una funcionalidad cumple los requisitos pero no es usable?",
+ o:["Cerrar la historia.","Reportar un bug o mejora explicando el impacto en el usuario.","Ignorarlo.","Cambiar el requerimiento."],
+ c:1},
+
+// 152
+{p:"¿Qué prueba ejecutarías primero en un build nuevo?",
+ o:["Exploratoria.","Smoke testing.","Carga.","UAT."],
+ c:1},
+
+// 153
+{p:"¿Qué caracteriza a un buen caso de prueba?",
+ o:["Ser largo.","Ser claro, reutilizable y verificable.","No tener resultado esperado.","Solo tener pasos."],
+ c:1},
+
+// 154
+{p:"¿Qué es el riesgo en testing?",
+ o:["Cantidad de bugs.","Probabilidad de fallo y su impacto.","Tiempo del sprint.","Cantidad de testers."],
+ c:1},
+
+// 155
+{p:"¿Qué harías si no hay documentación del sistema?",
+ o:["No probar.","Esperar instrucciones.","Usar exploratory testing y hablar con el equipo.","Cerrar historias."],
+ c:2},
+
+// 156
+{p:"¿Qué tipo de prueba valida que diferentes módulos trabajen juntos?",
+ o:["Unitaria.","Integración.","Usabilidad.","Smoke."],
+ c:1},
+
+// 157
+{p:"¿Qué es una prueba negativa?",
+ o:["Una prueba que falla.","Una prueba con datos inválidos o inesperados.","Una prueba automática.","Una prueba de carga."],
+ c:1},
+
+// 158
+{p:"¿Qué harías si detectas un bug en producción?",
+ o:["Ignorarlo.","Reportarlo, analizar impacto y comunicarlo al equipo.","Cerrar el ticket.","Esperar al usuario."],
+ c:1},
+
+// 159
+{p:"¿Qué aporta un QA al equipo además de encontrar bugs?",
+ o:["Nada.","Asegurar calidad, prevenir errores y mejorar procesos.","Solo documentar.","Cerrar tickets."],
+ c:1},
+
+// 160
+{p:"¿Por qué es importante la comunicación en QA?",
+ o:["Para cerrar más bugs.","Para coordinar con el equipo y reducir errores.","Solo para reportar.","No es importante."],
+ c:1},
 
 
 
